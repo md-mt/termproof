@@ -1,0 +1,37 @@
+[
+  {
+    "scope": "head",
+    "source": ".termproof/ci/20261227-104639-907023-generic-tui-workflow-default/session.mp4",
+    "path": "20261227-104639-907023-generic-tui-workflow-default/session.mp4"
+  },
+  {
+    "scope": "head",
+    "source": ".termproof/ci/20261227-104643-685357-colour-stress-default/session.mp4",
+    "path": "20261227-104643-685357-colour-stress-default/session.mp4"
+  },
+  {
+    "scope": "head",
+    "source": ".termproof/ci/20261227-104646-798383-multi-turn-conversation-default/session.mp4",
+    "path": "20261227-104646-798383-multi-turn-conversation-default/session.mp4"
+  },
+  {
+    "scope": "head",
+    "source": ".termproof/ci/20261227-104706-401626-pi-workflow-readonly-review-default/session.mp4",
+    "path": "20261227-104706-401626-pi-workflow-readonly-review-default/session.mp4"
+  },
+  {
+    "scope": "head",
+    "source": ".termproof/ci/20261227-104715-475212-pi-workflow-guarded-edit-default/session.mp4",
+    "path": "20261227-104715-475212-pi-workflow-guarded-edit-default/session.mp4"
+  },
+  {
+    "scope": "head",
+    "source": ".termproof/ci/20261227-104724-109102-pi-workflow-session-resume-export-default/session.mp4",
+    "path": "20261227-104724-109102-pi-workflow-session-resume-export-default/session.mp4"
+  },
+  {
+    "scope": "head",
+    "source": ".termproof/ci/20261227-104730-833465-pi-workflow-model-context-default/session.mp4",
+    "path": "20261227-104730-833465-pi-workflow-model-context-default/session.mp4"
+  }
+]
